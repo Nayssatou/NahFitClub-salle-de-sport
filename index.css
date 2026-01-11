@@ -1,0 +1,28 @@
+body{
+    background-color: #08020f;
+    color: #F1FAFF;
+}
+
+/* Header with logo background */
+header {
+   min-height: 100vh;
+    
+    background-repeat: no-repeat;
+    background-position: calc(50% + 50px) 50%;
+    background-size: 110%; /* 👈 léger zoom */
+    background-color: transparent;20px; /* espace pour le contenu s'il y a du texte */
+}
+
+#header h2 {
+    color: #4f517d;
+    text-align: center;
+}
+
+#header h3 {
+   color: #4f517d;
+    text-align: center;
+}
+
+.img {
+       background-position: calc(50% + 50px) 50%;
+    }
